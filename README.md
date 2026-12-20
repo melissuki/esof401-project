@@ -1,6 +1,6 @@
 # ESOF401 Final Project: From Code to Production
 
-Student: <Ad Soyad> - <Öğrenci No>
+Student: Melis Su Kaya - 20222022421
 
 A small Notes API (Flask) that is packaged with Docker, monitored with
 Prometheus and Grafana, and built by a GitHub Actions pipeline.

@@ -1,5 +1,7 @@
 # ESOF401 Final Project: From Code to Production
 
+![CI](https://github.com/melissuki/esof401-project/actions/workflows/ci.yml/badge.svg)
+
 Student: Melis Su Kaya - 20222022421
 
 A small Notes API (Flask) that is packaged with Docker, monitored with
@@ -41,5 +43,13 @@ to override the default credentials. No secrets are stored in this repository.
     pip install -r requirements.txt
     pytest
 
+## Architecture
+
+Developer -> GitHub -> GitHub Actions (test, build, smoke test, push to GHCR)
+
+docker compose: app (Flask :8000) <- Prometheus (:9090, scrapes /metrics every 5s) <- Grafana (:3000, provisioned dashboard)
+
 ## Tools used
-Docker, GitHub Actions, Prometheus + Grafana
+- Packaging: Docker + Docker Compose
+- CI/CD: GitHub Actions (+ GHCR)
+- Monitoring: Prometheus + Grafana
